@@ -7,3 +7,6 @@ out/
 *.mp3
 *.mp4
 __pycache__/
+.DS_Store
+blender/scene.py
+blender/demo/

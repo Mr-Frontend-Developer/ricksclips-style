@@ -39,9 +39,13 @@ elif ENGINE == 'CYCLES':
         S.cycles.device = 'GPU' if any(d.type != 'CPU' for d in pref.devices) else 'CPU'
     except Exception: S.cycles.device = 'CPU'
 else:
-    S.render.engine = 'BLENDER_EEVEE'
+    # Blender 4.2-4.5 calls EEVEE 'BLENDER_EEVEE_NEXT'; 4.1 and 5.x call it 'BLENDER_EEVEE'
+    _engines = [e.identifier for e in S.render.bl_rna.properties['engine'].enum_items]
+    S.render.engine = 'BLENDER_EEVEE_NEXT' if 'BLENDER_EEVEE_NEXT' in _engines else 'BLENDER_EEVEE'
     ee = S.eevee
-    for k, v in [('taa_render_samples', SAMPLES), ('use_shadows', True), ('use_raytracing', True), ('shadow_ray_count', 2), ('shadow_step_count', 6), ('use_gtao', True)]:
+    # EEVEE ray tracing on macOS/Metal tints the whole frame red with speckle noise; default it off there.  --rt on|off overrides.
+    RT = arg('--rt', 'off' if sys.platform == 'darwin' else 'on') == 'on'
+    for k, v in [('taa_render_samples', SAMPLES), ('use_shadows', True), ('use_raytracing', RT), ('shadow_ray_count', 2), ('shadow_step_count', 6), ('use_gtao', True)]:
         try: setattr(ee, k, v)
         except Exception: pass
     try: ee.ray_tracing_options.resolution_scale = '2'
