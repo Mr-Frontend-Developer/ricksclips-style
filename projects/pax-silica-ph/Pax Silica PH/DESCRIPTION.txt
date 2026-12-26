@@ -1,0 +1,23 @@
+Title options:
+  The 4,000 Acres Two Governments Can't Agree On
+  The Tech Park That Hasn't Been Built Yet
+  Why America's Chip Club Came to Tarlac
+
+Description:
+In April 2026 the Philippines joined Pax Silica, a US-led group of countries securing supply chains for chips, AI and critical minerals. The plan: a 4,000-acre (about 1,619-hectare) advanced manufacturing park in New Clark City, Tarlac. In May, the head of the Bases Conversion and Development Authority said Manila rejected a US request for American law and diplomatic immunity at the site; the US official leading Pax Silica said his remarks were taken out of context. Supporters point to investment and jobs; farmers' and fishing groups fear land conversion. The BCDA says there will be no evictions until funds and residents' rights are secured. As of late November 2026, the framework agreement had not been signed. Characters are illustrative, not likenesses of real people.
+
+Sources:
+- Philstar (May 19, 2026): https://www.philstar.com/headlines/2026/05/19/2529065/philippines-rejects-us-request-diplomatic-immunity-planned-ai-hub
+- Philstar (May 26, 2026): https://www.philstar.com/business/2026/05/26/2530687/us-official-says-immunity-pax-silica-clark-hub-taken-out-context
+- Daily Tribune: https://tribune.net.ph/2026/05/18/us-eyes-first-pax-silica-industrial-hub-in-new-clark-city
+- Philstar (Nov 25, 2026): https://www.philstar.com/headlines/2026/11/25/2572561/bcda-commits-no-pax-silica-evictions-until-funds-rights-secured
+- Rappler: https://www.rappler.com/philippines/no-pax-silica-deal-us-ambassador-lee-lipton-statement-asean-summit-2026/
+- Daily Tribune (Nov 4, 2026): https://tribune.net.ph/2026/11/04/pax-silica-draft-pact-awaits-us-counterpart-approval-palace
+- GMA News: https://www.gmanetwork.com/news/money/economy/1009135/pax-silica-to-operate-under-philippine-laws-bcda/story/
+- The Diplomat: https://thediplomat.com/2026/05/the-philippines-joins-washingtons-pax-silica/
+
+Music: "Nield Grohm Hanging 1" by Eugenio Mininni (Mixkit Stock Music Free License)
+Sound effects: Mixkit (Mixkit Sound Effects Free License)
+Voice: ElevenLabs (Free plan: attribution required - keep this line, and upgrade before monetising)
+
+BEFORE UPLOAD: re-check that the Pax Silica framework agreement is still unsigned (line "still isn't signed").

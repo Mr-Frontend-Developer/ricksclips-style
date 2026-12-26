@@ -1,0 +1,299 @@
+{
+ "duration": 73.454292,
+ "frames30": 2204,
+ "source": "whisper",
+ "segments": [
+  [
+   0.0,
+   4.078667
+  ],
+  [
+   4.4085,
+   5.231729
+  ],
+  [
+   5.576062,
+   8.130542
+  ],
+  [
+   8.627292,
+   12.627396
+  ],
+  [
+   12.958021,
+   16.34475
+  ],
+  [
+   16.695875,
+   17.453271
+  ],
+  [
+   17.760792,
+   19.701875
+  ],
+  [
+   20.131146,
+   21.929896
+  ],
+  [
+   22.264667,
+   23.447958
+  ],
+  [
+   23.744563,
+   25.029417
+  ],
+  [
+   25.35425,
+   26.479792
+  ],
+  [
+   26.804354,
+   28.696208
+  ],
+  [
+   28.816646,
+   30.015896
+  ],
+  [
+   30.364313,
+   31.925042
+  ],
+  [
+   32.290604,
+   32.892562
+  ],
+  [
+   33.341563,
+   35.468458
+  ],
+  [
+   35.931833,
+   37.897979
+  ],
+  [
+   38.238563,
+   39.881917
+  ],
+  [
+   40.206562,
+   40.995104
+  ],
+  [
+   41.315,
+   43.08325
+  ],
+  [
+   43.438167,
+   45.985292
+  ],
+  [
+   46.474646,
+   47.802125
+  ],
+  [
+   48.154562,
+   49.21025
+  ],
+  [
+   49.537083,
+   49.806583
+  ],
+  [
+   50.181292,
+   51.940125
+  ],
+  [
+   52.28475,
+   54.585542
+  ],
+  [
+   55.096958,
+   58.297271
+  ],
+  [
+   58.648917,
+   59.830417
+  ],
+  [
+   59.951771,
+   60.734917
+  ],
+  [
+   61.102833,
+   62.960083
+  ],
+  [
+   63.310938,
+   65.070667
+  ],
+  [
+   65.434625,
+   66.660271
+  ],
+  [
+   66.976229,
+   68.283896
+  ],
+  [
+   68.641708,
+   72.269437
+  ],
+  [
+   72.593167,
+   73.454292
+  ]
+ ],
+ "phrases": [
+  {
+   "text": "In May,",
+   "s": 0.0,
+   "e": 0.44
+  },
+  {
+   "text": "a Philippine official said America asked for something strange,",
+   "s": 0.76,
+   "e": 3.68
+  },
+  {
+   "text": "its own law,",
+   "s": 4.38,
+   "e": 5.02
+  },
+  {
+   "text": "on 4 ,000 acres of Philippine land.",
+   "s": 5.42,
+   "e": 7.94
+  },
+  {
+   "text": "A week later,",
+   "s": 8.52,
+   "e": 9.26
+  },
+  {
+   "text": "the American in charge said that was taken out of context.",
+   "s": 9.26,
+   "e": 12.2
+  },
+  {
+   "text": "You see,",
+   "s": 12.94,
+   "e": 13.18
+  },
+  {
+   "text": "those 4 ,000 acres sit in New Clark City in Tarlach,",
+   "s": 13.34,
+   "e": 17.3
+  },
+  {
+   "text": "right next to an old American airbase.",
+   "s": 17.58,
+   "e": 19.46
+  },
+  {
+   "text": "They're part of Pax Silica,",
+   "s": 19.92,
+   "e": 21.74
+  },
+  {
+   "text": "a club of countries led by the United States,",
+   "s": 22.14,
+   "e": 24.82
+  },
+  {
+   "text": "trying to make the Philippines joined in April.",
+   "s": 25.22,
+   "e": 31.8
+  },
+  {
+   "text": "The plan,",
+   "s": 32.28,
+   "e": 32.62
+  },
+  {
+   "text": "a giant high -tech factory park,",
+   "s": 33.26,
+   "e": 35.32
+  },
+  {
+   "text": "breaking ground before 2028.",
+   "s": 35.7,
+   "e": 37.78
+  },
+  {
+   "text": "Supporters see foreign money,",
+   "s": 38.2,
+   "e": 39.62
+  },
+  {
+   "text": "new jobs,",
+   "s": 40.08,
+   "e": 40.62
+  },
+  {
+   "text": "and a seat at the world's chip table.",
+   "s": 41.22,
+   "e": 42.92
+  },
+  {
+   "text": "Farmers and fishing groups see something else.",
+   "s": 43.4,
+   "e": 45.78
+  },
+  {
+   "text": "Land that feeds people,",
+   "s": 46.32,
+   "e": 47.66
+  },
+  {
+   "text": "turned into factories.",
+   "s": 47.98,
+   "e": 48.8
+  },
+  {
+   "text": "Wait,",
+   "s": 49.46,
+   "e": 49.64
+  },
+  {
+   "text": "so how many people actually live there?",
+   "s": 50.04,
+   "e": 51.8
+  },
+  {
+   "text": "Even senators say the numbers keep changing.",
+   "s": 52.3,
+   "e": 54.3
+  },
+  {
+   "text": "The government now promises no evictions until the money and the residents' rights are secured.",
+   "s": 54.8,
+   "e": 60.38
+  },
+  {
+   "text": "And that question about American law?",
+   "s": 61.14,
+   "e": 62.78
+  },
+  {
+   "text": "Manila says it already said no,",
+   "s": 63.28,
+   "e": 64.88
+  },
+  {
+   "text": "but the final agreement still isn't signed.",
+   "s": 65.38,
+   "e": 68.06
+  },
+  {
+   "text": "So for now,",
+   "s": 68.7,
+   "e": 69.18
+  },
+  {
+   "text": "the biggest thing built on those 4 ,000 acres is the argument.",
+   "s": 69.48,
+   "e": 73.08
+  }
+ ]
+}

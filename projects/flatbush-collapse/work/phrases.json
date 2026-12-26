@@ -1,0 +1,288 @@
+{
+ "duration": 65.570979,
+ "frames30": 1967,
+ "source": "whisper",
+ "segments": [
+  [
+   0.145146,
+   0.764229
+  ],
+  [
+   0.894104,
+   6.656896
+  ],
+  [
+   7.230646,
+   8.115333
+  ],
+  [
+   8.296229,
+   9.280833
+  ],
+  [
+   9.846417,
+   13.320167
+  ],
+  [
+   13.610979,
+   14.443875
+  ],
+  [
+   14.803,
+   15.757021
+  ],
+  [
+   15.940187,
+   17.589125
+  ],
+  [
+   18.011792,
+   20.797333
+  ],
+  [
+   21.413062,
+   23.567396
+  ],
+  [
+   23.917188,
+   24.550625
+  ],
+  [
+   24.744167,
+   25.884187
+  ],
+  [
+   26.248958,
+   27.849208
+  ],
+  [
+   28.212625,
+   30.465937
+  ],
+  [
+   30.736604,
+   31.665354
+  ],
+  [
+   32.010917,
+   34.041333
+  ],
+  [
+   34.426375,
+   37.347854
+  ],
+  [
+   37.925708,
+   40.75275
+  ],
+  [
+   41.138729,
+   42.570583
+  ],
+  [
+   42.921125,
+   44.564604
+  ],
+  [
+   44.942875,
+   46.238958
+  ],
+  [
+   46.649458,
+   47.987354
+  ],
+  [
+   48.316875,
+   49.434146
+  ],
+  [
+   49.789,
+   51.129792
+  ],
+  [
+   51.498125,
+   53.924792
+  ],
+  [
+   54.364667,
+   56.726771
+  ],
+  [
+   57.073812,
+   57.343917
+  ],
+  [
+   57.711396,
+   59.037
+  ],
+  [
+   59.392333,
+   61.361667
+  ],
+  [
+   61.886958,
+   63.784354
+  ],
+  [
+   64.1365,
+   65.570979
+  ]
+ ],
+ "phrases": [
+  {
+   "text": "In March,",
+   "s": 0.0,
+   "e": 0.48
+  },
+  {
+   "text": "a survey found visible cracks on the north wall of an apartment building in Flatbush,",
+   "s": 0.82,
+   "e": 5.98
+  },
+  {
+   "text": "Brooklyn.",
+   "s": 6.42,
+   "e": 6.44
+  },
+  {
+   "text": "By November,",
+   "s": 7.16,
+   "e": 7.56
+  },
+  {
+   "text": "the building was gone.",
+   "s": 8.18,
+   "e": 9.04
+  },
+  {
+   "text": "You see,",
+   "s": 9.78,
+   "e": 10.04
+  },
+  {
+   "text": "right next door,",
+   "s": 10.28,
+   "e": 11.0
+  },
+  {
+   "text": "a crew was digging a 14 -foot hole for a new building.",
+   "s": 11.14,
+   "e": 14.28
+  },
+  {
+   "text": "That same March,",
+   "s": 14.68,
+   "e": 15.5
+  },
+  {
+   "text": "the city stopped work on that site for missing protection over the building's next door.",
+   "s": 15.82,
+   "e": 20.64
+  },
+  {
+   "text": "The owner paid a $10 ,000 fine.",
+   "s": 21.38,
+   "e": 23.3
+  },
+  {
+   "text": "In May,",
+   "s": 23.94,
+   "e": 24.22
+  },
+  {
+   "text": "the work started again.",
+   "s": 24.62,
+   "e": 25.62
+  },
+  {
+   "text": "In October,",
+   "s": 25.62,
+   "e": 26.66
+  },
+  {
+   "text": "a tenant says he photographed cracks near the front door and reported them.",
+   "s": 26.66,
+   "e": 31.5
+  },
+  {
+   "text": "Then on Wednesday,",
+   "s": 31.98,
+   "e": 32.74
+  },
+  {
+   "text": "November 11,",
+   "s": 33.14,
+   "e": 33.82
+  },
+  {
+   "text": "the three -story building collapsed into the pit next door.",
+   "s": 34.2,
+   "e": 37.2
+  },
+  {
+   "text": "Construction workers who had barely escaped turn back and dug people out of the rubble.",
+   "s": 37.84,
+   "e": 42.38
+  },
+  {
+   "text": "Firefighters searched through the night.",
+   "s": 42.88,
+   "e": 44.42
+  },
+  {
+   "text": "18 people were hurt.",
+   "s": 45.22,
+   "e": 46.1
+  },
+  {
+   "text": "Four of them firefighters.",
+   "s": 46.76,
+   "e": 47.38
+  },
+  {
+   "text": "Eight people died.",
+   "s": 48.34,
+   "e": 49.12
+  },
+  {
+   "text": "Two of them were children.",
+   "s": 49.84,
+   "e": 50.82
+  },
+  {
+   "text": "The city says it has not determined the cause.",
+   "s": 51.36,
+   "e": 53.64
+  },
+  {
+   "text": "Prosecutors have opened a criminal inquiry.",
+   "s": 54.26,
+   "e": 56.28
+  },
+  {
+   "text": "Wait,",
+   "s": 56.98,
+   "e": 57.18
+  },
+  {
+   "text": "so what do the cracks mean?",
+   "s": 57.58,
+   "e": 58.8
+  },
+  {
+   "text": "That is now the question for investigators.",
+   "s": 59.3,
+   "e": 60.8
+  },
+  {
+   "text": "The March survey is still on file.",
+   "s": 61.84,
+   "e": 63.56
+  },
+  {
+   "text": "The wall it described is not.",
+   "s": 64.12,
+   "e": 65.34
+  }
+ ]
+}

@@ -1,0 +1,274 @@
+[
+ {
+  "file": "city_ambience",
+  "at": 0.0,
+  "offset": 2.0,
+  "dur": 7.3,
+  "dB_vs_voice": -24,
+  "fx": "afade=t=in:d=0.4,afade=t=out:st=6.9:d=0.4"
+ },
+ {
+  "file": "pigeon_coo",
+  "at": 0.2,
+  "offset": 0.0,
+  "dur": 4.0,
+  "dB_vs_voice": -22,
+  "fx": "afade=t=out:st=3.4:d=0.6"
+ },
+ {
+  "file": "camera_shutter",
+  "at": 2.28,
+  "offset": 0,
+  "dur": 0.4,
+  "dB_vs_voice": -12,
+  "fx": ""
+ },
+ {
+  "file": "air_woosh",
+  "at": 2.4,
+  "offset": 0,
+  "dur": 1.0,
+  "dB_vs_voice": -18,
+  "fx": "afade=t=out:st=0.7:d=0.3"
+ },
+ {
+  "file": "air_woosh",
+  "at": 4.35,
+  "offset": 0,
+  "dur": 1.0,
+  "dB_vs_voice": -19,
+  "fx": "afade=t=out:st=0.7:d=0.3"
+ },
+ {
+  "file": "pigeons_flutter",
+  "at": 6.2,
+  "offset": 0,
+  "dur": 2.2,
+  "dB_vs_voice": -14,
+  "fx": "afade=t=out:st=1.7:d=0.5"
+ },
+ {
+  "file": "city_ambience",
+  "at": 7.1,
+  "offset": 20.0,
+  "dur": 2.6,
+  "dB_vs_voice": -27,
+  "fx": "lowpass=f=700,afade=t=in:d=0.3,afade=t=out:st=2.2:d=0.4"
+ },
+ {
+  "file": "ambulance_siren",
+  "at": 7.2,
+  "offset": 1.0,
+  "dur": 2.5,
+  "dB_vs_voice": -27,
+  "fx": "lowpass=f=1800,afade=t=in:d=0.6,afade=t=out:st=1.9:d=0.6"
+ },
+ {
+  "file": "city_ambience",
+  "at": 9.6,
+  "offset": 12.0,
+  "dur": 16.0,
+  "dB_vs_voice": -24,
+  "fx": "afade=t=in:d=0.4,afade=t=out:st=15.6:d=0.4"
+ },
+ {
+  "file": "air_woosh",
+  "at": 9.62,
+  "offset": 0,
+  "dur": 1.0,
+  "dB_vs_voice": -17,
+  "fx": "afade=t=out:st=0.7:d=0.3"
+ },
+ {
+  "file": "air_woosh",
+  "at": 11.05,
+  "offset": 0,
+  "dur": 1.0,
+  "dB_vs_voice": -18,
+  "fx": "afade=t=out:st=0.7:d=0.3"
+ },
+ {
+  "file": "construction_bulldozer",
+  "at": 11.0,
+  "offset": 5.0,
+  "dur": 5.55,
+  "dB_vs_voice": -20,
+  "fx": "afade=t=in:d=0.4,afade=t=out:st=5.3:d=0.25"
+ },
+ {
+  "file": "air_woosh",
+  "at": 12.85,
+  "offset": 0,
+  "dur": 1.0,
+  "dB_vs_voice": -19,
+  "fx": "afade=t=out:st=0.7:d=0.3"
+ },
+ {
+  "file": "paper_slide",
+  "at": 16.48,
+  "offset": 0,
+  "dur": 1.1,
+  "dB_vs_voice": -11,
+  "fx": ""
+ },
+ {
+  "file": "paper_slide",
+  "at": 21.58,
+  "offset": 0,
+  "dur": 1.1,
+  "dB_vs_voice": -14,
+  "fx": ""
+ },
+ {
+  "file": "paper_slide",
+  "at": 23.98,
+  "offset": 0,
+  "dur": 1.1,
+  "dB_vs_voice": -15,
+  "fx": ""
+ },
+ {
+  "file": "construction_bulldozer",
+  "at": 24.55,
+  "offset": 30.0,
+  "dur": 1.1,
+  "dB_vs_voice": -20,
+  "fx": "afade=t=in:d=0.5,afade=t=out:st=0.8:d=0.3"
+ },
+ {
+  "file": "air_woosh",
+  "at": 24.1,
+  "offset": 0,
+  "dur": 1.0,
+  "dB_vs_voice": -18,
+  "fx": "afade=t=out:st=0.7:d=0.3"
+ },
+ {
+  "file": "air_woosh",
+  "at": 25.7,
+  "offset": 0,
+  "dur": 1.2,
+  "dB_vs_voice": -18,
+  "fx": "afade=t=out:st=0.9:d=0.3"
+ },
+ {
+  "file": "camera_shutter",
+  "at": 28.33,
+  "offset": 0,
+  "dur": 0.4,
+  "dB_vs_voice": -12,
+  "fx": ""
+ },
+ {
+  "file": "air_woosh",
+  "at": 31.95,
+  "offset": 0,
+  "dur": 1.0,
+  "dB_vs_voice": -20,
+  "fx": "afade=t=out:st=0.7:d=0.3"
+ },
+ {
+  "file": "city_ambience",
+  "at": 31.9,
+  "offset": 40.0,
+  "dur": 3.6,
+  "dB_vs_voice": -27,
+  "fx": "lowpass=f=900,afade=t=in:d=0.5,afade=t=out:st=3.2:d=0.4"
+ },
+ {
+  "file": "explosion_rocks_debris",
+  "at": 35.3,
+  "offset": 0.0,
+  "dur": 4.2,
+  "dB_vs_voice": -9,
+  "fx": "lowpass=f=380,afade=t=in:d=0.25,afade=t=out:st=3.0:d=1.2"
+ },
+ {
+  "file": "falling_bricks",
+  "at": 36.85,
+  "offset": 0,
+  "dur": 3.0,
+  "dB_vs_voice": -15,
+  "fx": "lowpass=f=2500"
+ },
+ {
+  "file": "falling_bricks",
+  "at": 41.05,
+  "offset": 0,
+  "dur": 3.0,
+  "dB_vs_voice": -19,
+  "fx": "lowpass=f=3000"
+ },
+ {
+  "file": "falling_bricks",
+  "at": 42.05,
+  "offset": 0.5,
+  "dur": 2.5,
+  "dB_vs_voice": -20,
+  "fx": "lowpass=f=3000"
+ },
+ {
+  "file": "ambulance_siren",
+  "at": 42.8,
+  "offset": 0.0,
+  "dur": 8.5,
+  "dB_vs_voice": -26,
+  "fx": "lowpass=f=1800,afade=t=in:d=1.0,afade=t=out:st=7.3:d=1.2"
+ },
+ {
+  "file": "city_ambience",
+  "at": 37.7,
+  "offset": 30.0,
+  "dur": 23.0,
+  "dB_vs_voice": -29,
+  "fx": "lowpass=f=700,afade=t=in:d=0.5,afade=t=out:st=22.4:d=0.6"
+ },
+ {
+  "file": "paper_slide",
+  "at": 54.25,
+  "offset": 0,
+  "dur": 1.1,
+  "dB_vs_voice": -16,
+  "fx": ""
+ },
+ {
+  "file": "air_woosh",
+  "at": 56.92,
+  "offset": 0,
+  "dur": 1.2,
+  "dB_vs_voice": -18,
+  "fx": "afade=t=out:st=0.9:d=0.3"
+ },
+ {
+  "file": "city_ambience",
+  "at": 56.9,
+  "offset": 50.0,
+  "dur": 2.0,
+  "dB_vs_voice": -25,
+  "fx": "afade=t=in:d=0.3,afade=t=out:st=1.6:d=0.4"
+ },
+ {
+  "file": "air_woosh",
+  "at": 58.95,
+  "offset": 0,
+  "dur": 1.0,
+  "dB_vs_voice": -20,
+  "fx": "afade=t=out:st=0.7:d=0.3"
+ },
+ {
+  "file": "air_woosh",
+  "at": 61.85,
+  "offset": 0,
+  "dur": 1.2,
+  "dB_vs_voice": -21,
+  "fx": "afade=t=out:st=0.9:d=0.3"
+ },
+ {
+  "file": "clock_ticking",
+  "at": 61.8,
+  "offset": 3.0,
+  "dur": 3.84,
+  "dB_vs_voice": -18,
+  "fx": "afade=t=in:d=0.4,afade=t=out:st=3.3:d=0.5"
+ }
+]

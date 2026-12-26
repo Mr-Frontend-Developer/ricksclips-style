@@ -1,0 +1,835 @@
+[
+ {
+  "w": "Panginoon...",
+  "s": 0.0,
+  "e": 0.24,
+  "speaker": "KALABAW",
+  "line": 0
+ },
+ {
+  "w": "may",
+  "s": 1.44,
+  "e": 1.58,
+  "speaker": "KALABAW",
+  "line": 0
+ },
+ {
+  "w": "traktora",
+  "s": 1.58,
+  "e": 1.9,
+  "speaker": "KALABAW",
+  "line": 0
+ },
+ {
+  "w": "na",
+  "s": 1.9,
+  "e": 2.26,
+  "speaker": "KALABAW",
+  "line": 0
+ },
+ {
+  "w": "sa",
+  "s": 2.26,
+  "e": 2.4,
+  "speaker": "KALABAW",
+  "line": 0
+ },
+ {
+  "w": "bukid.",
+  "s": 2.4,
+  "e": 2.88,
+  "speaker": "KALABAW",
+  "line": 0
+ },
+ {
+  "w": "Para",
+  "s": 3.42,
+  "e": 3.54,
+  "speaker": "KALABAW",
+  "line": 0
+ },
+ {
+  "w": "saan",
+  "s": 3.54,
+  "e": 3.72,
+  "speaker": "KALABAW",
+  "line": 0
+ },
+ {
+  "w": "pa",
+  "s": 3.82,
+  "e": 3.98,
+  "speaker": "KALABAW",
+  "line": 0
+ },
+ {
+  "w": "ako?",
+  "s": 3.98,
+  "e": 4.32,
+  "speaker": "KALABAW",
+  "line": 0
+ },
+ {
+  "w": "Halika,",
+  "s": 5.04,
+  "e": 5.44,
+  "speaker": "HESUS",
+  "line": 1
+ },
+ {
+  "w": "kaibigan.",
+  "s": 5.78,
+  "e": 6.18,
+  "speaker": "HESUS",
+  "line": 1
+ },
+ {
+  "w": "Tingnan",
+  "s": 6.78,
+  "e": 7.06,
+  "speaker": "HESUS",
+  "line": 1
+ },
+ {
+  "w": "mo",
+  "s": 7.06,
+  "e": 7.28,
+  "speaker": "HESUS",
+  "line": 1
+ },
+ {
+  "w": "ang",
+  "s": 7.28,
+  "e": 7.42,
+  "speaker": "HESUS",
+  "line": 1
+ },
+ {
+  "w": "palayang",
+  "s": 7.42,
+  "e": 7.88,
+  "speaker": "HESUS",
+  "line": 1
+ },
+ {
+  "w": "ito.",
+  "s": 7.88,
+  "e": 8.2,
+  "speaker": "HESUS",
+  "line": 1
+ },
+ {
+  "w": "Daan-daang",
+  "s": 8.74,
+  "e": 9.02,
+  "speaker": "HESUS",
+  "line": 2
+ },
+ {
+  "w": "taon,",
+  "s": 9.38,
+  "e": 9.82,
+  "speaker": "HESUS",
+  "line": 2
+ },
+ {
+  "w": "ikaw",
+  "s": 10.32,
+  "e": 10.58,
+  "speaker": "HESUS",
+  "line": 2
+ },
+ {
+  "w": "ang",
+  "s": 10.58,
+  "e": 10.76,
+  "speaker": "HESUS",
+  "line": 2
+ },
+ {
+  "w": "humila",
+  "s": 10.76,
+  "e": 11.16,
+  "speaker": "HESUS",
+  "line": 2
+ },
+ {
+  "w": "ng",
+  "s": 11.16,
+  "e": 11.42,
+  "speaker": "HESUS",
+  "line": 2
+ },
+ {
+  "w": "araro.",
+  "s": 11.42,
+  "e": 11.92,
+  "speaker": "HESUS",
+  "line": 2
+ },
+ {
+  "w": "Dahil",
+  "s": 12.4,
+  "e": 12.78,
+  "speaker": "HESUS",
+  "line": 2
+ },
+ {
+  "w": "sa'yo,",
+  "s": 12.78,
+  "e": 12.94,
+  "speaker": "HESUS",
+  "line": 2
+ },
+ {
+  "w": "may",
+  "s": 13.64,
+  "e": 13.76,
+  "speaker": "HESUS",
+  "line": 2
+ },
+ {
+  "w": "kanin",
+  "s": 13.76,
+  "e": 14.14,
+  "speaker": "HESUS",
+  "line": 2
+ },
+ {
+  "w": "sa",
+  "s": 14.14,
+  "e": 14.42,
+  "speaker": "HESUS",
+  "line": 2
+ },
+ {
+  "w": "bawat",
+  "s": 14.42,
+  "e": 14.72,
+  "speaker": "HESUS",
+  "line": 2
+ },
+ {
+  "w": "mesa.",
+  "s": 14.72,
+  "e": 14.96,
+  "speaker": "HESUS",
+  "line": 2
+ },
+ {
+  "w": "Noon",
+  "s": 15.6,
+  "e": 15.96,
+  "speaker": "KALABAW",
+  "line": 3
+ },
+ {
+  "w": "po",
+  "s": 15.96,
+  "e": 16.18,
+  "speaker": "KALABAW",
+  "line": 3
+ },
+ {
+  "w": "'yon.",
+  "s": 16.18,
+  "e": 16.66,
+  "speaker": "KALABAW",
+  "line": 3
+ },
+ {
+  "w": "Ngayon,",
+  "s": 17.18,
+  "e": 17.56,
+  "speaker": "KALABAW",
+  "line": 3
+ },
+ {
+  "w": "mabagal",
+  "s": 17.7,
+  "e": 18.16,
+  "speaker": "KALABAW",
+  "line": 3
+ },
+ {
+  "w": "na",
+  "s": 18.16,
+  "e": 18.28,
+  "speaker": "KALABAW",
+  "line": 3
+ },
+ {
+  "w": "raw",
+  "s": 18.28,
+  "e": 18.44,
+  "speaker": "KALABAW",
+  "line": 3
+ },
+ {
+  "w": "ako.",
+  "s": 18.44,
+  "e": 18.66,
+  "speaker": "KALABAW",
+  "line": 3
+ },
+ {
+  "w": "Ang",
+  "s": 19.28,
+  "e": 19.4,
+  "speaker": "HESUS",
+  "line": 4
+ },
+ {
+  "w": "halaga",
+  "s": 19.4,
+  "e": 19.76,
+  "speaker": "HESUS",
+  "line": 4
+ },
+ {
+  "w": "mo",
+  "s": 19.76,
+  "e": 20.06,
+  "speaker": "HESUS",
+  "line": 4
+ },
+ {
+  "w": "ay",
+  "s": 20.06,
+  "e": 20.2,
+  "speaker": "HESUS",
+  "line": 4
+ },
+ {
+  "w": "hindi",
+  "s": 20.2,
+  "e": 20.52,
+  "speaker": "HESUS",
+  "line": 4
+ },
+ {
+  "w": "nasusukat",
+  "s": 20.52,
+  "e": 21.18,
+  "speaker": "HESUS",
+  "line": 4
+ },
+ {
+  "w": "sa",
+  "s": 21.18,
+  "e": 21.32,
+  "speaker": "HESUS",
+  "line": 4
+ },
+ {
+  "w": "bilis.",
+  "s": 21.32,
+  "e": 21.76,
+  "speaker": "HESUS",
+  "line": 4
+ },
+ {
+  "w": "Nasusukat",
+  "s": 22.22,
+  "e": 22.86,
+  "speaker": "HESUS",
+  "line": 4
+ },
+ {
+  "w": "ito",
+  "s": 22.86,
+  "e": 23.14,
+  "speaker": "HESUS",
+  "line": 4
+ },
+ {
+  "w": "sa",
+  "s": 23.14,
+  "e": 23.36,
+  "speaker": "HESUS",
+  "line": 4
+ },
+ {
+  "w": "pusong",
+  "s": 23.36,
+  "e": 23.82,
+  "speaker": "HESUS",
+  "line": 4
+ },
+ {
+  "w": "hindi",
+  "s": 23.82,
+  "e": 24.14,
+  "speaker": "HESUS",
+  "line": 4
+ },
+ {
+  "w": "sumusuko.",
+  "s": 24.14,
+  "e": 24.84,
+  "speaker": "HESUS",
+  "line": 4
+ },
+ {
+  "w": "E",
+  "s": 25.32,
+  "e": 25.5,
+  "speaker": "KALABAW",
+  "line": 5
+ },
+ {
+  "w": "paano",
+  "s": 25.5,
+  "e": 26.12,
+  "speaker": "KALABAW",
+  "line": 5
+ },
+ {
+  "w": "po",
+  "s": 26.12,
+  "e": 26.34,
+  "speaker": "KALABAW",
+  "line": 5
+ },
+ {
+  "w": "bukas?",
+  "s": 26.34,
+  "e": 26.66,
+  "speaker": "KALABAW",
+  "line": 5
+ },
+ {
+  "w": "Ngayon",
+  "s": 26.66,
+  "e": 27.46,
+  "speaker": "HESUS",
+  "line": 6
+ },
+ {
+  "w": "pa",
+  "s": 27.46,
+  "e": 27.62,
+  "speaker": "HESUS",
+  "line": 6
+ },
+ {
+  "w": "lang,",
+  "s": 27.62,
+  "e": 28.06,
+  "speaker": "HESUS",
+  "line": 6
+ },
+ {
+  "w": "ang",
+  "s": 28.54,
+  "e": 28.64,
+  "speaker": "HESUS",
+  "line": 6
+ },
+ {
+  "w": "gatas",
+  "s": 28.64,
+  "e": 29.08,
+  "speaker": "HESUS",
+  "line": 6
+ },
+ {
+  "w": "mo",
+  "s": 29.08,
+  "e": 29.3,
+  "speaker": "HESUS",
+  "line": 6
+ },
+ {
+  "w": "ay",
+  "s": 29.3,
+  "e": 29.5,
+  "speaker": "HESUS",
+  "line": 6
+ },
+ {
+  "w": "nagiging",
+  "s": 29.5,
+  "e": 29.96,
+  "speaker": "HESUS",
+  "line": 6
+ },
+ {
+  "w": "kesong",
+  "s": 29.96,
+  "e": 30.42,
+  "speaker": "HESUS",
+  "line": 6
+ },
+ {
+  "w": "puti",
+  "s": 30.42,
+  "e": 30.82,
+  "speaker": "HESUS",
+  "line": 6
+ },
+ {
+  "w": "at",
+  "s": 30.82,
+  "e": 31.04,
+  "speaker": "HESUS",
+  "line": 6
+ },
+ {
+  "w": "pastillas.",
+  "s": 31.04,
+  "e": 31.7,
+  "speaker": "HESUS",
+  "line": 6
+ },
+ {
+  "w": "May",
+  "s": 32.14,
+  "e": 32.22,
+  "speaker": "HESUS",
+  "line": 6
+ },
+ {
+  "w": "bagong",
+  "s": 32.22,
+  "e": 32.62,
+  "speaker": "HESUS",
+  "line": 6
+ },
+ {
+  "w": "silbi",
+  "s": 32.62,
+  "e": 33.0,
+  "speaker": "HESUS",
+  "line": 6
+ },
+ {
+  "w": "ang",
+  "s": 33.0,
+  "e": 33.18,
+  "speaker": "HESUS",
+  "line": 6
+ },
+ {
+  "w": "lakas",
+  "s": 33.18,
+  "e": 33.48,
+  "speaker": "HESUS",
+  "line": 6
+ },
+ {
+  "w": "mo.",
+  "s": 33.48,
+  "e": 33.72,
+  "speaker": "HESUS",
+  "line": 6
+ },
+ {
+  "w": "Talaga",
+  "s": 34.2,
+  "e": 34.38,
+  "speaker": "KALABAW",
+  "line": 7
+ },
+ {
+  "w": "po?",
+  "s": 34.38,
+  "e": 34.72,
+  "speaker": "KALABAW",
+  "line": 7
+ },
+ {
+  "w": "Tingnan",
+  "s": 35.24,
+  "e": 35.48,
+  "speaker": "HESUS",
+  "line": 8
+ },
+ {
+  "w": "mo",
+  "s": 35.48,
+  "e": 35.68,
+  "speaker": "HESUS",
+  "line": 8
+ },
+ {
+  "w": "ang",
+  "s": 35.68,
+  "e": 35.8,
+  "speaker": "HESUS",
+  "line": 8
+ },
+ {
+  "w": "mga",
+  "s": 35.8,
+  "e": 36.04,
+  "speaker": "HESUS",
+  "line": 8
+ },
+ {
+  "w": "ibon.",
+  "s": 36.04,
+  "e": 36.36,
+  "speaker": "HESUS",
+  "line": 8
+ },
+ {
+  "w": "Hindi",
+  "s": 36.96,
+  "e": 37.12,
+  "speaker": "HESUS",
+  "line": 8
+ },
+ {
+  "w": "sila",
+  "s": 37.12,
+  "e": 37.48,
+  "speaker": "HESUS",
+  "line": 8
+ },
+ {
+  "w": "nag-iipon",
+  "s": 37.48,
+  "e": 37.62,
+  "speaker": "HESUS",
+  "line": 8
+ },
+ {
+  "w": "sa",
+  "s": 38.08,
+  "e": 38.26,
+  "speaker": "HESUS",
+  "line": 8
+ },
+ {
+  "w": "kamalig,",
+  "s": 38.26,
+  "e": 38.7,
+  "speaker": "HESUS",
+  "line": 8
+ },
+ {
+  "w": "pero",
+  "s": 39.1,
+  "e": 39.42,
+  "speaker": "HESUS",
+  "line": 8
+ },
+ {
+  "w": "hindi",
+  "s": 39.42,
+  "e": 39.7,
+  "speaker": "HESUS",
+  "line": 8
+ },
+ {
+  "w": "sila",
+  "s": 39.7,
+  "e": 40.06,
+  "speaker": "HESUS",
+  "line": 8
+ },
+ {
+  "w": "pinababayaan.",
+  "s": 40.06,
+  "e": 41.02,
+  "speaker": "HESUS",
+  "line": 8
+ },
+ {
+  "w": "Ikaw",
+  "s": 41.4,
+  "e": 41.62,
+  "speaker": "HESUS",
+  "line": 8
+ },
+ {
+  "w": "pa",
+  "s": 41.62,
+  "e": 41.82,
+  "speaker": "HESUS",
+  "line": 8
+ },
+ {
+  "w": "kaya?",
+  "s": 41.82,
+  "e": 42.12,
+  "speaker": "HESUS",
+  "line": 8
+ },
+ {
+  "w": "At",
+  "s": 42.62,
+  "e": 42.76,
+  "speaker": "HESUS",
+  "line": 9
+ },
+ {
+  "w": "kapag",
+  "s": 42.76,
+  "e": 43.04,
+  "speaker": "HESUS",
+  "line": 9
+ },
+ {
+  "w": "mabigat",
+  "s": 43.04,
+  "e": 43.56,
+  "speaker": "HESUS",
+  "line": 9
+ },
+ {
+  "w": "ang",
+  "s": 43.56,
+  "e": 43.66,
+  "speaker": "HESUS",
+  "line": 9
+ },
+ {
+  "w": "pamatok,",
+  "s": 43.66,
+  "e": 44.2,
+  "speaker": "HESUS",
+  "line": 9
+ },
+ {
+  "w": "lumapit",
+  "s": 44.74,
+  "e": 45.2,
+  "speaker": "HESUS",
+  "line": 9
+ },
+ {
+  "w": "ka",
+  "s": 45.2,
+  "e": 45.28,
+  "speaker": "HESUS",
+  "line": 9
+ },
+ {
+  "w": "sa",
+  "s": 45.28,
+  "e": 45.46,
+  "speaker": "HESUS",
+  "line": 9
+ },
+ {
+  "w": "akin.",
+  "s": 45.46,
+  "e": 45.74,
+  "speaker": "HESUS",
+  "line": 9
+ },
+ {
+  "w": "Sabay",
+  "s": 46.26,
+  "e": 46.66,
+  "speaker": "HESUS",
+  "line": 9
+ },
+ {
+  "w": "nating",
+  "s": 46.66,
+  "e": 47.0,
+  "speaker": "HESUS",
+  "line": 9
+ },
+ {
+  "w": "papasanin.",
+  "s": 47.0,
+  "e": 47.68,
+  "speaker": "HESUS",
+  "line": 9
+ },
+ {
+  "w": "Sabay",
+  "s": 48.38,
+  "e": 49.1,
+  "speaker": "KALABAW",
+  "line": 10
+ },
+ {
+  "w": "po",
+  "s": 49.1,
+  "e": 49.28,
+  "speaker": "KALABAW",
+  "line": 10
+ },
+ {
+  "w": "tayo?",
+  "s": 49.28,
+  "e": 49.68,
+  "speaker": "KALABAW",
+  "line": 10
+ },
+ {
+  "w": "Palagi.",
+  "s": 50.16,
+  "e": 50.56,
+  "speaker": "HESUS",
+  "line": 11
+ },
+ {
+  "w": "Sige",
+  "s": 51.14,
+  "e": 51.3,
+  "speaker": "KALABAW",
+  "line": 12
+ },
+ {
+  "w": "po!",
+  "s": 51.3,
+  "e": 51.6,
+  "speaker": "KALABAW",
+  "line": 12
+ },
+ {
+  "w": "Kalabaw",
+  "s": 52.04,
+  "e": 52.46,
+  "speaker": "KALABAW",
+  "line": 12
+ },
+ {
+  "w": "ako.",
+  "s": 52.46,
+  "e": 52.66,
+  "speaker": "KALABAW",
+  "line": 12
+ },
+ {
+  "w": "Matiyaga,",
+  "s": 53.2,
+  "e": 53.7,
+  "speaker": "KALABAW",
+  "line": 12
+ },
+ {
+  "w": "masipag...",
+  "s": 54.14,
+  "e": 54.66,
+  "speaker": "KALABAW",
+  "line": 12
+ },
+ {
+  "w": "at",
+  "s": 54.8,
+  "e": 55.16,
+  "speaker": "KALABAW",
+  "line": 12
+ },
+ {
+  "w": "may",
+  "s": 55.16,
+  "e": 55.42,
+  "speaker": "KALABAW",
+  "line": 12
+ },
+ {
+  "w": "pag-asa!",
+  "s": 55.42,
+  "e": 55.66,
+  "speaker": "KALABAW",
+  "line": 12
+ }
+]

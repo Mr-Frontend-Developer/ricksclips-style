@@ -1,0 +1,6 @@
+Read blend: "/Users/kennsmac/Library/Mobile Documents/com~apple~CloudDocs/Downloads/ricksclips-style 2/projects/flatbush-collapse/blender/gui_shot21.blend"
+Error: 'bpy.app.timers' callback <function <lambda> at 0x1868dfce0> did not return None or float.
+Saved session recovery to "/var/folders/d9/llx3mnx91bz561m5c0b680400000gp/T/quit.blend"
+
+Blender quit
+Error: Not freed memory blocks: 1, total unfreed memory 0.062584 MB

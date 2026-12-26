@@ -1,0 +1,258 @@
+[
+ {
+  "file": "city_ambience",
+  "at": 5.6,
+  "offset": 3.0,
+  "dur": 2.9,
+  "dB_vs_voice": -28,
+  "fx": "lowpass=f=900,afade=t=in:d=0.3,afade=t=out:st=2.5:d=0.4"
+ },
+ {
+  "file": "pigeon_coo",
+  "at": 5.8,
+  "offset": 0.0,
+  "dur": 2.6,
+  "dB_vs_voice": -26,
+  "fx": "afade=t=out:st=2.0:d=0.6"
+ },
+ {
+  "file": "city_ambience",
+  "at": 12.9,
+  "offset": 8.0,
+  "dur": 7.1,
+  "dB_vs_voice": -27,
+  "fx": "lowpass=f=1200,afade=t=in:d=0.3,afade=t=out:st=6.7:d=0.4"
+ },
+ {
+  "file": "city_ambience",
+  "at": 15.2,
+  "offset": 25.0,
+  "dur": 2.4,
+  "dB_vs_voice": -20,
+  "fx": "afade=t=in:d=0.4,afade=t=out:st=1.9:d=0.5"
+ },
+ {
+  "file": "city_ambience",
+  "at": 32.2,
+  "offset": 33.0,
+  "dur": 7.8,
+  "dB_vs_voice": -28,
+  "fx": "lowpass=f=1000,afade=t=in:d=0.3,afade=t=out:st=7.4:d=0.4"
+ },
+ {
+  "file": "pigeon_coo",
+  "at": 43.3,
+  "offset": 0.0,
+  "dur": 6.0,
+  "dB_vs_voice": -25,
+  "fx": "afade=t=in:d=0.3,afade=t=out:st=5.4:d=0.6"
+ },
+ {
+  "file": "city_ambience",
+  "at": 43.3,
+  "offset": 40.0,
+  "dur": 11.3,
+  "dB_vs_voice": -29,
+  "fx": "lowpass=f=900,afade=t=in:d=0.3,afade=t=out:st=10.9:d=0.4"
+ },
+ {
+  "file": "city_ambience",
+  "at": 54.7,
+  "offset": 50.0,
+  "dur": 6.3,
+  "dB_vs_voice": -29,
+  "fx": "lowpass=f=900,afade=t=in:d=0.3,afade=t=out:st=5.9:d=0.4"
+ },
+ {
+  "file": "city_ambience",
+  "at": 68.6,
+  "offset": 55.0,
+  "dur": 4.78,
+  "dB_vs_voice": -29,
+  "fx": "lowpass=f=800,afade=t=in:d=0.3,afade=t=out:st=4.2:d=0.5"
+ },
+ {
+  "file": "clock_ticking",
+  "at": 0.0,
+  "offset": 5.0,
+  "dur": 5.6,
+  "dB_vs_voice": -30,
+  "fx": "afade=t=out:st=5.2:d=0.4"
+ },
+ {
+  "file": "clock_ticking",
+  "at": 61.0,
+  "offset": 10.0,
+  "dur": 7.6,
+  "dB_vs_voice": -30,
+  "fx": "afade=t=in:d=0.3,afade=t=out:st=7.2:d=0.4"
+ },
+ {
+  "file": "air_woosh",
+  "at": 2.02,
+  "offset": 0,
+  "dur": 1.0,
+  "dB_vs_voice": -21,
+  "fx": "afade=t=out:st=0.7:d=0.3"
+ },
+ {
+  "file": "paper_slide",
+  "at": 4.4,
+  "offset": 0,
+  "dur": 1.1,
+  "dB_vs_voice": -15,
+  "fx": ""
+ },
+ {
+  "file": "air_woosh",
+  "at": 5.95,
+  "offset": 0,
+  "dur": 1.2,
+  "dB_vs_voice": -17,
+  "fx": "afade=t=out:st=0.9:d=0.3"
+ },
+ {
+  "file": "air_woosh",
+  "at": 12.92,
+  "offset": 0,
+  "dur": 1.0,
+  "dB_vs_voice": -19,
+  "fx": "afade=t=out:st=0.7:d=0.3"
+ },
+ {
+  "file": "air_woosh",
+  "at": 17.65,
+  "offset": 0,
+  "dur": 1.0,
+  "dB_vs_voice": -17,
+  "fx": "afade=t=out:st=0.7:d=0.3"
+ },
+ {
+  "file": "pigeons_flutter",
+  "at": 18.0,
+  "offset": 0,
+  "dur": 2.2,
+  "dB_vs_voice": -16,
+  "fx": "afade=t=out:st=1.7:d=0.5"
+ },
+ {
+  "file": "air_woosh",
+  "at": 20.25,
+  "offset": 0,
+  "dur": 1.0,
+  "dB_vs_voice": -19,
+  "fx": "afade=t=out:st=0.7:d=0.3"
+ },
+ {
+  "file": "air_woosh",
+  "at": 24.82,
+  "offset": 0,
+  "dur": 1.0,
+  "dB_vs_voice": -19,
+  "fx": "afade=t=out:st=0.7:d=0.3"
+ },
+ {
+  "file": "construction_bulldozer",
+  "at": 32.7,
+  "offset": 40.0,
+  "dur": 3.0,
+  "dB_vs_voice": -22,
+  "fx": "lowpass=f=500,afade=t=in:d=0.6,afade=t=out:st=2.4:d=0.6"
+ },
+ {
+  "file": "air_woosh",
+  "at": 32.6,
+  "offset": 0,
+  "dur": 1.2,
+  "dB_vs_voice": -18,
+  "fx": "afade=t=out:st=0.9:d=0.3"
+ },
+ {
+  "file": "paper_slide",
+  "at": 38.6,
+  "offset": 0,
+  "dur": 1.1,
+  "dB_vs_voice": -17,
+  "fx": ""
+ },
+ {
+  "file": "air_woosh",
+  "at": 40.02,
+  "offset": 0,
+  "dur": 1.0,
+  "dB_vs_voice": -20,
+  "fx": "afade=t=out:st=0.7:d=0.3"
+ },
+ {
+  "file": "pigeons_flutter",
+  "at": 43.6,
+  "offset": 0,
+  "dur": 2.2,
+  "dB_vs_voice": -18,
+  "fx": "afade=t=out:st=1.7:d=0.5"
+ },
+ {
+  "file": "construction_bulldozer",
+  "at": 46.4,
+  "offset": 50.0,
+  "dur": 2.4,
+  "dB_vs_voice": -23,
+  "fx": "lowpass=f=450,afade=t=in:d=0.6,afade=t=out:st=1.8:d=0.6"
+ },
+ {
+  "file": "air_woosh",
+  "at": 46.75,
+  "offset": 0,
+  "dur": 1.0,
+  "dB_vs_voice": -19,
+  "fx": "afade=t=out:st=0.7:d=0.3"
+ },
+ {
+  "file": "air_woosh",
+  "at": 52.22,
+  "offset": 0,
+  "dur": 1.0,
+  "dB_vs_voice": -21,
+  "fx": "afade=t=out:st=0.7:d=0.3"
+ },
+ {
+  "file": "paper_slide",
+  "at": 56.5,
+  "offset": 0,
+  "dur": 1.1,
+  "dB_vs_voice": -18,
+  "fx": ""
+ },
+ {
+  "file": "paper_slide",
+  "at": 61.3,
+  "offset": 0,
+  "dur": 1.1,
+  "dB_vs_voice": -16,
+  "fx": ""
+ },
+ {
+  "file": "paper_slide",
+  "at": 65.5,
+  "offset": 0,
+  "dur": 1.1,
+  "dB_vs_voice": -15,
+  "fx": ""
+ },
+ {
+  "file": "air_woosh",
+  "at": 68.62,
+  "offset": 0,
+  "dur": 1.2,
+  "dB_vs_voice": -18,
+  "fx": "afade=t=out:st=0.9:d=0.3"
+ },
+ {
+  "file": "air_woosh",
+  "at": 71.62,
+  "offset": 0,
+  "dur": 1.0,
+  "dB_vs_voice": -20,
+  "fx": "afade=t=out:st=0.7:d=0.3"
+ }
+]

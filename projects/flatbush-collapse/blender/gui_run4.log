@@ -1,0 +1,10 @@
+Read blend: "/Users/kennsmac/Library/Mobile Documents/com~apple~CloudDocs/Downloads/ricksclips-style 2/projects/flatbush-collapse/blender/gui_shot19.blend"
+Traceback (most recent call last):
+  File "/Users/kennsmac/Library/Mobile Documents/com~apple~CloudDocs/Downloads/ricksclips-style 2/projects/flatbush-collapse/blender/gui_shot19_wire2.py", line 7, in setup
+    sp.shading.type = 'WIREFRAME'; sp.shading.wireframe_color_type = 'SINGLE'; sp.overlay.show_overlays = True; sp.show_gizmo = True
+                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: bpy_struct: item.attr = val: enum "SINGLE" not found in ('THEME', 'OBJECT', 'RANDOM')
+Saved session recovery to "/var/folders/d9/llx3mnx91bz561m5c0b680400000gp/T/quit.blend"
+
+Blender quit
+Error: Not freed memory blocks: 1, total unfreed memory 0.062584 MB
