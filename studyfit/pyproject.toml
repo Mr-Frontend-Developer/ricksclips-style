@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "studyfit"
+version = "0.1.0"
+description = "Fit study tasks into the free hours you have before each deadline."
+readme = "README.md"
+requires-python = ">=3.9"
+
+[project.scripts]
+studyfit = "studyfit:main"
+
+[tool.setuptools]
+py-modules = ["studyfit"]
